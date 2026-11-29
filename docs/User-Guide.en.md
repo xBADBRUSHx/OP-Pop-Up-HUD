@@ -69,7 +69,11 @@ Open the **Edit (编辑)** group in the command palette. **多图层选区（实
 
 Set the save folder, sampling interval, and resolution in **Recording & Export (录制与导出)**. Click the Toolbar recording button to start, pause, or resume. **Shift + Alt + left-click** stops recording. Pause or stop before exporting a video. FFmpeg is included; no separate installation is needed.
 
-Recording uses 8-bit output. A 16-bit source is converted for recording; 32-bit HDR documents are unsupported. The original document is unchanged.
+**Save Step Image** preserves the RGB document's color profile and transparency in the PNG so you can reopen it in Photoshop. You can use sRGB, Display P3 or DCI-P3. Photoshop converts samples from untagged, grayscale and CMYK documents to sRGB.
+
+**Export Video** converts colors to SDR Rec.709 for sharing online. The MP4 displays transparent areas on white. Saturated colors outside the video gamut may look slightly different.
+
+Recordings use 8-bit output. Sampling a 16-bit document preserves the original document's bit depth and profile. Recording requires an 8-bit or 16-bit document.
 
 Click a timer to start, pause, or resume it. **Hold the left mouse button for about half a second** to open its controls, choose a mode, set a countdown, or stop the timer.
 
