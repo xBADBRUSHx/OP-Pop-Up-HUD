@@ -69,9 +69,13 @@ Open the **Edit (编辑)** group in the command palette. **多图层选区（实
 
 Set the save folder, sampling interval, and resolution in **Recording & Export (录制与导出)**. Click the Toolbar recording button to start, pause, or resume. **Shift + Alt + left-click** stops recording. Pause or stop before exporting a video. FFmpeg is included; no separate installation is needed.
 
+To continue an existing project, pause recording, select the original project folder under **Recording Save Location (录制保存位置)**, then click the Toolbar recording button. You can export another document while the original recording is paused.
+
+The resolution preset caps the longer edge of new recording frames and exported video. With 4K selected, a 2000 × 3000 canvas keeps its size and a 4000 × 6000 canvas scales to 2560 × 3840. Manual step images retain the original canvas size.
+
 **Save Step Image** preserves the RGB document's color profile and transparency in the PNG so you can reopen it in Photoshop. You can use sRGB, Display P3 or DCI-P3. Photoshop converts samples from untagged, grayscale and CMYK documents to sRGB.
 
-**Export Video** converts colors to SDR Rec.709 for sharing online. The MP4 displays transparent areas on white. Saturated colors outside the video gamut may look slightly different.
+**Export Video** preserves the brightness of sRGB artwork and converts wider-gamut frames such as P3 to sRGB before encoding the MP4. The MP4 displays transparent areas on white. Saturated colors outside the video gamut may look slightly different.
 
 Recordings use 8-bit output. Sampling a 16-bit document preserves the original document's bit depth and profile. Recording requires an 8-bit or 16-bit document.
 
