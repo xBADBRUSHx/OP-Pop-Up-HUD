@@ -35,6 +35,8 @@ Keep Photoshop in the foreground and move the pointer over the canvas. Shortcuts
 
 Enable **上下移动调整笔刷大小** under **Settings → Brushes & Gestures → Brush Gestures** to resize the brush by moving up or down while holding S. Up and right increase the size. Down and left decrease it. The option defaults to off.
 
+If you rotate your stylus barrel to control the brush tip, open **Settings → General & Shortcuts → Brush Gesture Shortcuts** and turn off **启用笔刷角度快捷键** (Enable brush angle shortcut). This disables both S + left click and any custom angle shortcut. Touching the canvas with the pen while holding S ends the gesture and passes the stroke to Photoshop. Size and opacity gestures still work. The option is on by default. Turning it back on restores your angle shortcut.
+
 Point to a palette slot and release the shortcut to select it, or left-click the slot. Release over the center to cancel. Use **Shift + middle-click** to assign the current brush to a brush slot and **Shift + Alt + middle-click** to clear it. While holding W or Z, press the corresponding group number to switch groups.
 
 The quick color picker defaults to **Hold to show**. Choose **Press to toggle** in **Settings → Color Picker → Quick Color Picker** to open it with one press of Q and close it with another press or Esc. It also closes when command search takes focus or you leave Photoshop.
