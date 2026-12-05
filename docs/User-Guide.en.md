@@ -71,7 +71,9 @@ Open the **Edit (编辑)** group in the command palette. **多图层选区（实
 
 Set the save folder, sampling interval, and resolution in **Recording & Export (录制与导出)**. Click the Toolbar recording button to start, pause, or resume. **Shift + Alt + left-click** stops recording. Pause or stop before exporting a video. FFmpeg is included; no separate installation is needed.
 
-To continue an existing project, pause recording, select the original project folder under **Recording Save Location (录制保存位置)**, then click the Toolbar recording button. You can export another document while the original recording is paused.
+When you reopen a document with a recognized timeline, hover over the recording button to see **Continue Recording (继续录制)**. Click to append to that timeline. To reconnect an external project, select its original folder under **Recording Save Location (录制保存位置)**.
+
+Enable **Resume recording when reopening the document (重新打开文档时自动续录)** to continue the last running recording when you open its document. Sampling starts after the canvas changes. The switch defaults to off. After pausing or stopping, click the recording button to continue manually.
 
 The resolution preset caps the longer edge of new recording frames and exported video. With 4K selected, a 2000 × 3000 canvas keeps its size and a 4000 × 6000 canvas scales to 2560 × 3840. Manual step images retain the original canvas size.
 
