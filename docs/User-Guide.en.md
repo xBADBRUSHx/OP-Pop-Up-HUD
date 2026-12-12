@@ -53,7 +53,21 @@ Search for **Eyedropper** to assign one of Photoshop's five layer sampling scope
 
 Brush, Eraser, Smudge, Command and Blend Mode palettes share one size setting in **General & Shortcuts → General (通用) → Quick palette size (%) (快捷面板大小)**. Follow the global HUD size or set a shared 50–200% size. In the same section, **Quick palette highlight color (快捷面板高亮颜色)** changes their slot hover fills and selected outlines. Enter a `#RRGGBB` value and confirm; the default is yellow `#FFB219`.
 
+## Move layers between groups
+
+Hold **Z** and press **Shift + middle-click** on an empty slot. Search for **Move Layers (移动图层)** and select it. You can also add it to the Toolbar or assign a shortcut under **通用与快捷键**.
+
+Select layers or groups in Photoshop, then run **Move Layers**. Search by group name or use the double arrows to expand or collapse one level at a time.
+
+- Click a group name to move the selection to the top of that group.
+- Click the arrow beside a group, then click a layer in the right column to place the selection immediately above it.
+- Choose **文档根目录** to move the selection out of all groups.
+
+Press **Esc** to cancel or **Ctrl + Z** to undo the move. Drag the title bar or the edges to reposition or resize the panel. It remembers both settings.
+
 ## Arrange the Toolbar
+
+Set **工具栏大小** under **工具栏 → 工具栏外观** to a value from 50% to 200%. Choose **跟随全局 HUD** to use the global size again.
 
 - Hold the middle mouse button over a tool and drag to reorder it or drag it out to remove it.
 - Open **…** to bring a tool back. When the Toolbar is empty, drag a tool onto **…** to restore the first item. A short middle-click on a tool in that menu also appends it.
