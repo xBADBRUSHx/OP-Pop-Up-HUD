@@ -2,9 +2,15 @@
 
 Photoshop 绘画快捷工具：拾色、笔刷、工具与命令，以及录制、导出和计时器。
 
-**2.1.8** · 可试用 7 天
+**2.1.9** · 可试用 7 天
 
-[下载安装包](https://github.com/xBADBRUSHx/OP-Pop-Up-HUD/releases/download/v2.1.8/OP-Pop-Up-HUD-Setup-2.1.8.exe) · [独立清理工具](https://github.com/xBADBRUSHx/OP-Pop-Up-HUD/releases/download/v2.1.8/OP-Pop-Up-HUD-Cleanup.zip) · [产品官网](https://badbrush.org/op-popup-hud/) · [更新说明](https://github.com/xBADBRUSHx/OP-Pop-Up-HUD/releases/tag/v2.1.8)
+[下载安装包](https://github.com/xBADBRUSHx/OP-Pop-Up-HUD/releases/download/v2.1.9/OP-Pop-Up-HUD-Setup-2.1.9.exe) · [独立清理工具](https://github.com/xBADBRUSHx/OP-Pop-Up-HUD/releases/download/v2.1.9/OP-Pop-Up-HUD-Cleanup.zip) · [产品官网](https://badbrush.org/op-popup-hud/) · [更新说明](https://github.com/xBADBRUSHx/OP-Pop-Up-HUD/releases/tag/v2.1.9)
+
+## 2.1.9 新功能
+
+在 **HSV 方形** 或 **HSV 三角形** 中按住 **Shift** 显示等明度线。先按住 Shift，再拖动外圈换色相，或在内侧调饱和度，就能保持当前的感知明度。
+
+在设置右上角可切换中英文，点问号可离线查看中文指南。
 
 ## 安装
 
@@ -24,4 +30,4 @@ Photoshop 绘画快捷工具：拾色、笔刷、工具与命令，以及录制�
 
 ## 遇到问题
 
-在设置或安装错误页面点击 **生成问题报告**，将 ZIP 和问题描述发至 **100209743@qq.com**。
+点击设置右上角的报告图标，或在安装错误页生成问题报告，将 ZIP 和问题描述发至 **100209743@qq.com**。
