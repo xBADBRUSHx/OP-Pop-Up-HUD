@@ -12,7 +12,7 @@ See the [complete Chinese guide](User-Guide.zh-CN.md) for detailed instructions.
 
 The trial runs for seven consecutive days after it is first claimed. Reinstalling or clearing local activation does not restart it. Initial activation and trial registration require an internet connection.
 
-Run Setup directly for normal updates and same-version repair. Settings, authorization, brushes, and recordings are preserved. Creative Cloud installation or sign-in is not required. If Setup asks you to clean an old installation, run the accompanying standalone cleaner first, then run Setup again.
+Run Setup directly for normal updates and same-version repair. Settings, authorization, brushes, and recordings are preserved. Setup uses the Adobe installer when available. If prompted, open Creative Cloud, sign in and retry. If Setup asks you to clean an old installation, run the accompanying standalone cleaner first, then run Setup again.
 
 If Setup reports that Photoshop or HUD is still running, keep Setup open, save your work, close the listed applications, and click **Continue installation (已关闭，继续安装)**. Click **Back (返回)** to return to the ready-to-install page. Setup does not forcibly close applications.
 
@@ -123,7 +123,7 @@ Click **NEW** on the Toolbar or at the top right of Settings to read the release
 
 After the download is verified, save your work and close Photoshop and HUD when prompted. Leave Setup open and click **Continue installation**. Normal updates preserve settings and authorization.
 
-To uninstall, close Photoshop and HUD, then remove **OP Pop-Up** from Windows **Settings → Apps → Installed apps**. Settings, authorization data, and recording files remain for a future reinstall. For same-version repair, run Setup again.
+To uninstall, close Photoshop and HUD, then remove **OP Pop-Up** from Windows **Settings → Apps → Installed apps**. If prompted, open Creative Cloud, sign in and retry. Settings, authorization data, and recording files remain for a future reinstall. For same-version repair, run Setup again.
 
 For help, generate a problem report by clicking the report icon at the top right of Settings or from a Setup error page. Send the ZIP and a description to **100209743@qq.com**. The report is not sent automatically and does not collect artwork.
 
